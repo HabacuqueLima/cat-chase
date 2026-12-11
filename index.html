@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101613">
+  <title>CAT CHASE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cabinet">
+    <header class="topbar">
+      <div class="brand">CAT<span>_</span>CHASE</div>
+      <div class="subtitle">A ROOFTOP PHOTOGRAPHIC PURSUIT</div>
+    </header>
+    <section class="screen-wrap" aria-label="Jogo CAT CHASE">
+      <canvas id="game" width="960" height="540" aria-label="Jogo de plataforma CAT CHASE"></canvas>
+      <div class="scanlines"></div>
+      <div id="overlay" class="overlay">
+        <div class="eyebrow">A GAME ABOUT THE PERFECT SHOT</div>
+        <h1>CAT CHASE</h1>
+        <p>Um gato. Uma Leica. Uma cidade inteira de telhados.</p>
+        <button id="start">INICIAR JOGO</button>
+        <small>SETAS / A D para mover · ESPAÇO para pular · X para fotografar</small>
+      </div>
+    </section>
+    <footer>
+      <div><span class="key">←</span><span class="key">→</span> MOVER <span class="key">SPACE</span> PULAR <span class="key">X</span> FOTO</div>
+      <div class="credit">FILM IS NOT DEAD. CATS ARE FAST.</div>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
